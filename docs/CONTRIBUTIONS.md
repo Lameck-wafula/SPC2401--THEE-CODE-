@@ -30,11 +30,11 @@ The project requires contributions in the following areas:
 
 | Team Member | Assigned Tasks | Completed Contributions |
 |---|---|---|
-| Member 1 | Project coordination | To be updated |
-| Member 2 | RMI implementation | To be updated |
-| Member 3 | Client development | To be updated |
-| Member 4 | Testing | To be updated |
-| Member 5 | Documentation | To be updated |
+| A | Project coordination |  |
+|B  | RMI implementation |  |
+| C | Client development |  |
+| D | Testing |  |
+| E | Documentation | |
 
 ## Team Commitment
 
