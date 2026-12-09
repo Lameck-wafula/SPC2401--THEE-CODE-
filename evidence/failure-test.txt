@@ -1,0 +1,2 @@
+PASS T13 injected server processing delay: 3206 ms (not network emulation)
+PASS T14 server terminated mid-call; three attempts failed; outcome not guaranteed by client alone

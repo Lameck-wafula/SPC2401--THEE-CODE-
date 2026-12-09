@@ -1,0 +1,28 @@
+PASS unknown student
+2026-11-30T06:12:04.307858704Z SUBMIT MarkRequest[requestId=one, studentId=S, unitCode=U, mark=78]
+PASS duplicate request
+PASS get mark
+PASS invalid mark
+2026-11-30T06:12:04.326964454Z SUBMIT MarkRequest[requestId=cc7efa1b-4e08-4203-8fe0-69400722d767, studentId=S0, unitCode=U, mark=0]
+2026-11-30T06:12:04.327119342Z SUBMIT MarkRequest[requestId=e12ced1c-ce04-489c-97a7-2c42fb2c9d5d, studentId=S1, unitCode=U, mark=1]
+2026-11-30T06:12:04.327468306Z SUBMIT MarkRequest[requestId=718c3c91-5e15-4723-aebc-471a62de3bf5, studentId=S3, unitCode=U, mark=3]
+2026-11-30T06:12:04.327622729Z SUBMIT MarkRequest[requestId=8b95d543-00aa-4149-a3c8-525db24c692f, studentId=S4, unitCode=U, mark=4]
+2026-11-30T06:12:04.327721042Z SUBMIT MarkRequest[requestId=6d436ae5-4428-438d-b4b1-8545ee504c28, studentId=S2, unitCode=U, mark=2]
+2026-11-30T06:12:04.330506366Z SUBMIT MarkRequest[requestId=a3f68695-b35e-4407-bb98-2c2c120774d4, studentId=S5, unitCode=U, mark=5]
+2026-11-30T06:12:04.330635289Z SUBMIT MarkRequest[requestId=a5efa9cf-2430-4e69-9a9b-520b0366a6b3, studentId=S6, unitCode=U, mark=6]
+2026-11-30T06:12:04.330763372Z SUBMIT MarkRequest[requestId=db2f1e12-0a3b-438c-a5de-3810ba9c63e7, studentId=S7, unitCode=U, mark=7]
+2026-11-30T06:12:04.330935931Z SUBMIT MarkRequest[requestId=d8de0e4d-6424-407a-9d68-27ea4d627033, studentId=S9, unitCode=U, mark=9]
+2026-11-30T06:12:04.331364752Z SUBMIT MarkRequest[requestId=88a25662-e0f4-4dfa-aca7-8ae23d12851f, studentId=S8, unitCode=U, mark=8]
+2026-11-30T06:12:04.332618813Z SUBMIT MarkRequest[requestId=49655c9d-02c9-44f3-85e5-94985abd5018, studentId=S10, unitCode=U, mark=10]
+2026-11-30T06:12:04.332720256Z SUBMIT MarkRequest[requestId=d058b1c8-5f0e-462c-ae89-2f4e6dcc301c, studentId=S11, unitCode=U, mark=11]
+2026-11-30T06:12:04.332832499Z SUBMIT MarkRequest[requestId=bd395d20-5b6d-4bc6-9621-e644f1b48486, studentId=S12, unitCode=U, mark=12]
+2026-11-30T06:12:04.332925043Z SUBMIT MarkRequest[requestId=82daf73b-8787-4539-bc19-61c0f260c0d7, studentId=S13, unitCode=U, mark=13]
+2026-11-30T06:12:04.333133798Z SUBMIT MarkRequest[requestId=27f787c0-2ab6-4876-a60a-a1f7c63d9e9b, studentId=S14, unitCode=U, mark=14]
+2026-11-30T06:12:04.333291153Z SUBMIT MarkRequest[requestId=ff5efec5-ff78-4897-970b-54d1c52cdd8b, studentId=S16, unitCode=U, mark=16]
+2026-11-30T06:12:04.333457704Z SUBMIT MarkRequest[requestId=dbc90365-bfd5-42b7-a278-007c0e03002e, studentId=S18, unitCode=U, mark=18]
+2026-11-30T06:12:04.333557214Z SUBMIT MarkRequest[requestId=f9fbef08-238e-45c9-920c-00e1deef55e6, studentId=S15, unitCode=U, mark=15]
+2026-11-30T06:12:04.333648672Z SUBMIT MarkRequest[requestId=fc5d8d94-312e-4484-bc2b-482edc9a2450, studentId=S19, unitCode=U, mark=19]
+2026-11-30T06:12:04.333970736Z SUBMIT MarkRequest[requestId=765106b0-bb96-4d8f-91e0-c877c1c4ecba, studentId=S17, unitCode=U, mark=17]
+PASS 20 concurrent submissions
+PASS callback reentry
+2026-11-30T06:12:04.336673761Z NOTIFIED S

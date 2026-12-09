@@ -1,0 +1,12 @@
+PASS T01 unknown student
+PASS T02 lower boundary
+PASS T03 upper boundary
+PASS T04 invalid mark
+PASS T05 duplicate does not overwrite newer mark
+PASS T06 conflicting request ID
+PASS T07 callback and reentry
+PASS T08 unsubscribe
+PASS T09 lease expiry
+PASS T10 healthy callback despite offline listener (verify server log)
+PASS T11 20 concurrent remote callers, distinct records
+PASS T12 unit isolation

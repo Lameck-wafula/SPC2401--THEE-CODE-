@@ -1,0 +1,1 @@
+PASS T15 simulated client socket write delay; submit + get: 306 ms
