@@ -1,20 +1,25 @@
-
 # Maven build output
 target/
 
-# Compiled Java files
+# Java compiled files
 *.class
 
 # Log files
 *.log
-
-# IDE files
-.idea/
+logs/
 
 # VS Code workspace settings
 .vscode/
 
+# IntelliJ settings
+.idea/
+*.iml
+
 # Operating system files
 .DS_Store
 Thumbs.db
+desktop.ini
 
+# Temporary files
+*.tmp
+*.bak
